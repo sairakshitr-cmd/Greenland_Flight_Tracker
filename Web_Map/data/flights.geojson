@@ -1,4 +1,113 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.2292,
+          64.3498
+        ]
+      },
+      "properties": {
+        "callsign": "FIN33V",
+        "country": "Finland",
+        "altitude_ft": 35000,
+        "speed_kmh": 838,
+        "heading": 85.56,
+        "updated_utc": "2026-11-29 10:44:46 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.2977,
+          63.6725
+        ]
+      },
+      "properties": {
+        "callsign": "TRA91B",
+        "country": "Kingdom of the Netherlands",
+        "altitude_ft": 31850,
+        "speed_kmh": 723,
+        "heading": 135.21,
+        "updated_utc": "2026-11-29 10:44:46 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.2279,
+          63.9749
+        ]
+      },
+      "properties": {
+        "callsign": "ICE201",
+        "country": "Iceland",
+        "altitude_ft": 29125,
+        "speed_kmh": 863,
+        "heading": 279.14,
+        "updated_utc": "2026-11-29 10:44:46 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.1619,
+          65.0791
+        ]
+      },
+      "properties": {
+        "callsign": "N652AM",
+        "country": "United States",
+        "altitude_ft": 38000,
+        "speed_kmh": 837,
+        "heading": 268.35,
+        "updated_utc": "2026-11-29 10:44:46 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.871,
+          62.9692
+        ]
+      },
+      "properties": {
+        "callsign": "AAL51",
+        "country": "United States",
+        "altitude_ft": 32000,
+        "speed_kmh": 902,
+        "heading": 297.77,
+        "updated_utc": "2026-11-29 10:44:46 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.1237,
+          63.2162
+        ]
+      },
+      "properties": {
+        "callsign": "EZY42FB",
+        "country": "United Kingdom",
+        "altitude_ft": 34800,
+        "speed_kmh": 838,
+        "heading": 116.79,
+        "updated_utc": "2026-11-29 10:44:46 UTC"
+      }
+    }
+  ]
 }
