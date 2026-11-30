@@ -6,107 +6,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -20.1863,
-          65.0465
+          -25.7946,
+          63.5144
         ]
       },
       "properties": {
-        "callsign": "ASA100",
-        "country": "United States",
-        "altitude_ft": 38975,
-        "speed_kmh": 920,
-        "heading": 120.49,
-        "updated_utc": "2026-11-30 09:27:38 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -25.8992,
-          65.6782
-        ]
-      },
-      "properties": {
-        "callsign": "THY8JK",
-        "country": "Turkey",
-        "altitude_ft": 41000,
-        "speed_kmh": 940,
-        "heading": 102.75,
-        "updated_utc": "2026-11-30 09:27:38 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.5922,
-          64.0428
-        ]
-      },
-      "properties": {
-        "callsign": "ICE300",
-        "country": "Iceland",
-        "altitude_ft": 5075,
-        "speed_kmh": 324,
-        "heading": 41.52,
-        "updated_utc": "2026-11-30 09:27:38 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.6094,
-          63.9894
-        ]
-      },
-      "properties": {
-        "callsign": "UAL912",
-        "country": "United States",
-        "altitude_ft": 1150,
-        "speed_kmh": 28,
-        "heading": 0,
-        "updated_utc": "2026-11-30 09:27:38 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -23.4414,
-          61.7451
-        ]
-      },
-      "properties": {
-        "callsign": "LOT2098",
-        "country": "Poland",
-        "altitude_ft": 39000,
-        "speed_kmh": 987,
-        "heading": 79.51,
-        "updated_utc": "2026-11-30 09:27:38 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.6056,
-          63.9544
-        ]
-      },
-      "properties": {
-        "callsign": "WMT2769",
+        "callsign": "VJT792",
         "country": "Malta",
-        "altitude_ft": 1400,
-        "speed_kmh": 261,
-        "heading": 0.41,
-        "updated_utc": "2026-11-30 09:27:38 UTC"
+        "altitude_ft": 47000,
+        "speed_kmh": 867,
+        "heading": 256.79,
+        "updated_utc": "2026-11-30 22:48:42 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.1024,
+          61.6098
+        ]
+      },
+      "properties": {
+        "callsign": "FDX32",
+        "country": "United States",
+        "altitude_ft": 32000,
+        "speed_kmh": 857,
+        "heading": 281.72,
+        "updated_utc": "2026-11-30 22:48:42 UTC"
       }
     }
   ]
