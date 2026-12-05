@@ -6,17 +6,71 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -22.1967,
-          64.131
+          -22.8633,
+          62.1752
         ]
       },
       "properties": {
-        "callsign": "ICE455",
-        "country": "Iceland",
-        "altitude_ft": 5750,
-        "speed_kmh": 467,
-        "heading": 287.79,
-        "updated_utc": "2026-12-04 23:13:00 UTC"
+        "callsign": "DLH493",
+        "country": "Germany",
+        "altitude_ft": 39000,
+        "speed_kmh": 964,
+        "heading": 115.24,
+        "updated_utc": "2026-12-05 04:21:25 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.3195,
+          63.0569
+        ]
+      },
+      "properties": {
+        "callsign": "THY12E",
+        "country": "Turkey",
+        "altitude_ft": 37000,
+        "speed_kmh": 1012,
+        "heading": 91.47,
+        "updated_utc": "2026-12-05 04:21:25 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.036,
+          70.443
+        ]
+      },
+      "properties": {
+        "callsign": "UAE1KM",
+        "country": "United Arab Emirates",
+        "altitude_ft": 40000,
+        "speed_kmh": 2677,
+        "heading": 135,
+        "updated_utc": "2026-12-05 04:21:25 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -28.3217,
+          62.3865
+        ]
+      },
+      "properties": {
+        "callsign": "UPS214",
+        "country": "United States",
+        "altitude_ft": 32000,
+        "speed_kmh": 787,
+        "heading": 278.93,
+        "updated_utc": "2026-12-05 04:21:25 UTC"
       }
     }
   ]
