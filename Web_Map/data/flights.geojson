@@ -1,4 +1,149 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.6625,
+          64.5121
+        ]
+      },
+      "properties": {
+        "callsign": "ICE61G",
+        "country": "Iceland",
+        "altitude_ft": 13525,
+        "speed_kmh": 377,
+        "heading": 251.65,
+        "updated_utc": "2026-12-06 10:52:13 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.1673,
+          65.2804
+        ]
+      },
+      "properties": {
+        "callsign": "AIC97C",
+        "country": "India",
+        "altitude_ft": 35000,
+        "speed_kmh": 974,
+        "heading": 106.13,
+        "updated_utc": "2026-12-06 10:52:13 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.9678,
+          63.998
+        ]
+      },
+      "properties": {
+        "callsign": "THY9WC",
+        "country": "Turkey",
+        "altitude_ft": 39000,
+        "speed_kmh": 1016,
+        "heading": 96.8,
+        "updated_utc": "2026-12-06 10:52:13 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.7143,
+          63.5263
+        ]
+      },
+      "properties": {
+        "callsign": "TRA91B",
+        "country": "Kingdom of the Netherlands",
+        "altitude_ft": 34225,
+        "speed_kmh": 901,
+        "heading": 115.04,
+        "updated_utc": "2026-12-06 10:52:13 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.6089,
+          63.9917
+        ]
+      },
+      "properties": {
+        "callsign": "FIN33V",
+        "country": "Finland",
+        "altitude_ft": null,
+        "speed_kmh": 30,
+        "heading": 90,
+        "updated_utc": "2026-12-06 10:52:13 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.905,
+          63.6423
+        ]
+      },
+      "properties": {
+        "callsign": "THY10",
+        "country": "Turkey",
+        "altitude_ft": 35000,
+        "speed_kmh": 967,
+        "heading": 111.11,
+        "updated_utc": "2026-12-06 10:52:13 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.6272,
+          63.9912
+        ]
+      },
+      "properties": {
+        "callsign": "EJU67MX",
+        "country": "Austria",
+        "altitude_ft": null,
+        "speed_kmh": 28,
+        "heading": 16.88,
+        "updated_utc": "2026-12-06 10:52:13 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.2396,
+          64.1326
+        ]
+      },
+      "properties": {
+        "callsign": "RCH405",
+        "country": "United States",
+        "altitude_ft": 31025,
+        "speed_kmh": 943,
+        "heading": 90.11,
+        "updated_utc": "2026-12-06 10:52:13 UTC"
+      }
+    }
+  ]
 }
