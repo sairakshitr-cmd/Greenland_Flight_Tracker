@@ -1,41 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -20.7618,
-          62.1231
-        ]
-      },
-      "properties": {
-        "callsign": "ICE971",
-        "country": "Iceland",
-        "altitude_ft": 37700,
-        "speed_kmh": 838,
-        "heading": 340.64,
-        "updated_utc": "2026-12-05 21:29:38 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -21.2671,
-          63.6627
-        ]
-      },
-      "properties": {
-        "callsign": "EZY63VA",
-        "country": "United Kingdom",
-        "altitude_ft": 26625,
-        "speed_kmh": 816,
-        "heading": 111.85,
-        "updated_utc": "2026-12-05 21:29:38 UTC"
-      }
-    }
-  ]
+  "features": []
 }
