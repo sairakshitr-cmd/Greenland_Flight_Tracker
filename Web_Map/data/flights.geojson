@@ -6,17 +6,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -19.8478,
-          62.7616
+          -24.2833,
+          65.1035
         ]
       },
       "properties": {
-        "callsign": "VM767",
+        "callsign": "THY184",
+        "country": "Turkey",
+        "altitude_ft": 34825,
+        "speed_kmh": 795,
+        "heading": 270.53,
+        "updated_utc": "2026-12-09 05:02:01 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.4679,
+          63.5284
+        ]
+      },
+      "properties": {
+        "callsign": "UAL901",
         "country": "United States",
-        "altitude_ft": 38000,
-        "speed_kmh": 568,
-        "heading": 312.49,
-        "updated_utc": "2026-12-08 20:39:39 UTC"
+        "altitude_ft": 39000,
+        "speed_kmh": 975,
+        "heading": 127.98,
+        "updated_utc": "2026-12-09 05:02:01 UTC"
       }
     },
     {
@@ -24,17 +42,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -25.3941,
-          62.5581
+          -27.2717,
+          66.2899
         ]
       },
       "properties": {
-        "callsign": "LOT4TL",
-        "country": "Portugal",
-        "altitude_ft": 36000,
-        "speed_kmh": 731,
-        "heading": 257.41,
-        "updated_utc": "2026-12-08 20:39:39 UTC"
+        "callsign": "DAL142",
+        "country": "United States",
+        "altitude_ft": 37000,
+        "speed_kmh": 897,
+        "heading": 123.72,
+        "updated_utc": "2026-12-09 05:02:01 UTC"
       }
     },
     {
@@ -42,35 +60,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -19.5825,
-          64.9864
+          -22.4288,
+          64.0649
         ]
       },
       "properties": {
-        "callsign": "LOT45",
-        "country": "Poland",
-        "altitude_ft": 36000,
-        "speed_kmh": 842,
-        "heading": 278.99,
-        "updated_utc": "2026-12-08 20:39:39 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.6113,
-          63.9875
-        ]
-      },
-      "properties": {
-        "callsign": "EZY98UW",
-        "country": "United Kingdom",
-        "altitude_ft": null,
-        "speed_kmh": 26,
-        "heading": 180,
-        "updated_utc": "2026-12-08 20:39:39 UTC"
+        "callsign": "GJI85U",
+        "country": "Ireland",
+        "altitude_ft": 7450,
+        "speed_kmh": 517,
+        "heading": 111.23,
+        "updated_utc": "2026-12-09 05:02:01 UTC"
       }
     }
   ]
