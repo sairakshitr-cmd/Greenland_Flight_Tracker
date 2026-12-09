@@ -6,17 +6,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -24.2833,
-          65.1035
+          -23.9621,
+          61.9298
         ]
       },
       "properties": {
-        "callsign": "THY184",
+        "callsign": "THY7",
         "country": "Turkey",
-        "altitude_ft": 34825,
-        "speed_kmh": 795,
-        "heading": 270.53,
-        "updated_utc": "2026-12-09 05:02:01 UTC"
+        "altitude_ft": 36000,
+        "speed_kmh": 916,
+        "heading": 293.97,
+        "updated_utc": "2026-12-09 18:53:16 UTC"
       }
     },
     {
@@ -24,17 +24,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -21.4679,
-          63.5284
+          -20.5219,
+          66.0828
         ]
       },
       "properties": {
-        "callsign": "UAL901",
-        "country": "United States",
-        "altitude_ft": 39000,
-        "speed_kmh": 975,
-        "heading": 127.98,
-        "updated_utc": "2026-12-09 05:02:01 UTC"
+        "callsign": "THY75D",
+        "country": "Turkey",
+        "altitude_ft": 36000,
+        "speed_kmh": 847,
+        "heading": 288.08,
+        "updated_utc": "2026-12-09 18:53:16 UTC"
       }
     },
     {
@@ -42,17 +42,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -27.2717,
-          66.2899
+          -25.0351,
+          63.1217
         ]
       },
       "properties": {
-        "callsign": "DAL142",
-        "country": "United States",
-        "altitude_ft": 37000,
-        "speed_kmh": 897,
-        "heading": 123.72,
-        "updated_utc": "2026-12-09 05:02:01 UTC"
+        "callsign": "THY40Y",
+        "country": "Turkey",
+        "altitude_ft": 35975,
+        "speed_kmh": 887,
+        "heading": 270,
+        "updated_utc": "2026-12-09 18:53:16 UTC"
       }
     },
     {
@@ -60,17 +60,107 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -22.4288,
-          64.0649
+          -27.5549,
+          66.0935
         ]
       },
       "properties": {
-        "callsign": "GJI85U",
-        "country": "Ireland",
-        "altitude_ft": 7450,
-        "speed_kmh": 517,
-        "heading": 111.23,
-        "updated_utc": "2026-12-09 05:02:01 UTC"
+        "callsign": "THY8DE",
+        "country": "Turkey",
+        "altitude_ft": 38000,
+        "speed_kmh": 842,
+        "heading": 267.35,
+        "updated_utc": "2026-12-09 18:53:16 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.5541,
+          66.129
+        ]
+      },
+      "properties": {
+        "callsign": "FIN15",
+        "country": "Finland",
+        "altitude_ft": 36050,
+        "speed_kmh": 810,
+        "heading": 248.13,
+        "updated_utc": "2026-12-09 18:53:16 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.3213,
+          61.7412
+        ]
+      },
+      "properties": {
+        "callsign": "THY5",
+        "country": "Turkey",
+        "altitude_ft": 33000,
+        "speed_kmh": 952,
+        "heading": 280.65,
+        "updated_utc": "2026-12-09 18:53:16 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.2865,
+          65.0035
+        ]
+      },
+      "properties": {
+        "callsign": "ICE50R",
+        "country": "Iceland",
+        "altitude_ft": 19625,
+        "speed_kmh": 566,
+        "heading": 52.04,
+        "updated_utc": "2026-12-09 18:53:16 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.3854,
+          63.6342
+        ]
+      },
+      "properties": {
+        "callsign": "EJU3972",
+        "country": "Austria",
+        "altitude_ft": 34925,
+        "speed_kmh": 864,
+        "heading": 95.78,
+        "updated_utc": "2026-12-09 18:53:16 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.1872,
+          62.2115
+        ]
+      },
+      "properties": {
+        "callsign": "WIN1200",
+        "country": "Mexico",
+        "altitude_ft": 34000,
+        "speed_kmh": 919,
+        "heading": 280.92,
+        "updated_utc": "2026-12-09 18:53:16 UTC"
       }
     }
   ]
