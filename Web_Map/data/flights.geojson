@@ -6,17 +6,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -20.6864,
-          63.8297
+          -21.9333,
+          64.1321
         ]
       },
       "properties": {
-        "callsign": "WZZ89J",
-        "country": "Hungary",
-        "altitude_ft": 20125,
-        "speed_kmh": 644,
-        "heading": 294.65,
-        "updated_utc": "2026-12-13 00:20:08 UTC"
+        "callsign": "PUPSM",
+        "country": "Slovenia",
+        "altitude_ft": null,
+        "speed_kmh": null,
+        "heading": 270,
+        "updated_utc": "2026-12-13 13:40:39 UTC"
       }
     },
     {
@@ -24,53 +24,89 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -23.684,
-          64.1642
+          -17.0467,
+          62.6639
         ]
       },
       "properties": {
-        "callsign": "FDX5103",
+        "callsign": "UNKNOWN",
+        "country": "Kingdom of the Netherlands",
+        "altitude_ft": 40000,
+        "speed_kmh": 713,
+        "heading": 293.57,
+        "updated_utc": "2026-12-13 13:40:39 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.9421,
+          64.8564
+        ]
+      },
+      "properties": {
+        "callsign": "ICG35",
+        "country": "Iceland",
+        "altitude_ft": 7150,
+        "speed_kmh": 289,
+        "heading": 330.8,
+        "updated_utc": "2026-12-13 13:40:39 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.5771,
+          62.9204
+        ]
+      },
+      "properties": {
+        "callsign": "ICE417",
+        "country": "Iceland",
+        "altitude_ft": 21225,
+        "speed_kmh": 754,
+        "heading": 337.15,
+        "updated_utc": "2026-12-13 13:40:39 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.141,
+          63.6662
+        ]
+      },
+      "properties": {
+        "callsign": "ICE35E",
+        "country": "Iceland",
+        "altitude_ft": 7575,
+        "speed_kmh": 555,
+        "heading": 314.19,
+        "updated_utc": "2026-12-13 13:40:39 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.0733,
+          64.5462
+        ]
+      },
+      "properties": {
+        "callsign": "CNV836",
         "country": "United States",
-        "altitude_ft": 32025,
-        "speed_kmh": 796,
-        "heading": 289.87,
-        "updated_utc": "2026-12-13 00:20:08 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.361,
-          63.9415
-        ]
-      },
-      "properties": {
-        "callsign": "FDX5198",
-        "country": "United States",
-        "altitude_ft": 32000,
-        "speed_kmh": 824,
-        "heading": 291.2,
-        "updated_utc": "2026-12-13 00:20:08 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -23.5767,
-          65.2576
-        ]
-      },
-      "properties": {
-        "callsign": "BOX446",
-        "country": "Germany",
-        "altitude_ft": 30000,
-        "speed_kmh": 864,
-        "heading": 278.01,
-        "updated_utc": "2026-12-13 00:20:08 UTC"
+        "altitude_ft": 34000,
+        "speed_kmh": 784,
+        "heading": 287.32,
+        "updated_utc": "2026-12-13 13:40:39 UTC"
       }
     }
   ]
