@@ -6,17 +6,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -19.5541,
-          63.576
+          -25.8715,
+          64.445
         ]
       },
       "properties": {
-        "callsign": "DHK3996",
-        "country": "United Kingdom",
-        "altitude_ft": 25700,
-        "speed_kmh": 784,
-        "heading": 296.2,
-        "updated_utc": "2026-12-14 04:35:13 UTC"
+        "callsign": "ICE116",
+        "country": "Iceland",
+        "altitude_ft": 29800,
+        "speed_kmh": 746,
+        "heading": 100.44,
+        "updated_utc": "2026-12-14 21:35:52 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.3601,
+          64.0922
+        ]
+      },
+      "properties": {
+        "callsign": "ICE971",
+        "country": "Iceland",
+        "altitude_ft": 5400,
+        "speed_kmh": 445,
+        "heading": 338.02,
+        "updated_utc": "2026-12-14 21:35:52 UTC"
       }
     }
   ]
