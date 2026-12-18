@@ -1,41 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -21.2072,
-          63.2802
-        ]
-      },
-      "properties": {
-        "callsign": "ICE973",
-        "country": "Iceland",
-        "altitude_ft": 19575,
-        "speed_kmh": 710,
-        "heading": 313.52,
-        "updated_utc": "2026-12-17 21:25:37 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.1005,
-          63.2747
-        ]
-      },
-      "properties": {
-        "callsign": "UPS202",
-        "country": "United States",
-        "altitude_ft": 32000,
-        "speed_kmh": 848,
-        "heading": 285.19,
-        "updated_utc": "2026-12-17 21:25:37 UTC"
-      }
-    }
-  ]
+  "features": []
 }
