@@ -6,17 +6,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -22.2157,
-          65.5287
+          -22.1563,
+          63.97
         ]
       },
       "properties": {
-        "callsign": "N750KD",
+        "callsign": "SAS4786",
+        "country": "Sweden",
+        "altitude_ft": 11150,
+        "speed_kmh": 602,
+        "heading": 108.1,
+        "updated_utc": "2026-12-18 12:34:06 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.2121,
+          64.6246
+        ]
+      },
+      "properties": {
+        "callsign": "AAL51",
         "country": "United States",
-        "altitude_ft": 45000,
-        "speed_kmh": 975,
-        "heading": 118.61,
-        "updated_utc": "2026-12-18 06:02:35 UTC"
+        "altitude_ft": 32000,
+        "speed_kmh": 839,
+        "heading": 294.25,
+        "updated_utc": "2026-12-18 12:34:06 UTC"
       }
     },
     {
@@ -24,71 +42,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -25.0287,
-          61.5798
+          -22.6199,
+          63.9933
         ]
       },
       "properties": {
-        "callsign": "FIN20",
-        "country": "Finland",
-        "altitude_ft": 39000,
-        "speed_kmh": 967,
-        "heading": 78.17,
-        "updated_utc": "2026-12-18 06:02:35 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -23.297,
-          63.9204
-        ]
-      },
-      "properties": {
-        "callsign": "ICE622",
-        "country": "Iceland",
-        "altitude_ft": 6175,
-        "speed_kmh": 459,
-        "heading": 64.68,
-        "updated_utc": "2026-12-18 06:02:35 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -26.0238,
-          63.2614
-        ]
-      },
-      "properties": {
-        "callsign": "ICE616",
-        "country": "Iceland",
-        "altitude_ft": 28475,
-        "speed_kmh": 786,
-        "heading": 58.78,
-        "updated_utc": "2026-12-18 06:02:35 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.6114,
-          63.9883
-        ]
-      },
-      "properties": {
-        "callsign": "ICE38C",
-        "country": "Iceland",
+        "callsign": "EZY42FB",
+        "country": "United Kingdom",
         "altitude_ft": null,
-        "speed_kmh": 15,
-        "heading": 343.12,
-        "updated_utc": "2026-12-18 06:02:35 UTC"
+        "speed_kmh": 5,
+        "heading": 180,
+        "updated_utc": "2026-12-18 12:34:06 UTC"
       }
     },
     {
@@ -96,17 +60,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -25.5243,
-          63.6711
+          -16.3019,
+          62.9202
         ]
       },
       "properties": {
-        "callsign": "ICE2B",
+        "callsign": "BAW8",
+        "country": "United Kingdom",
+        "altitude_ft": 41000,
+        "speed_kmh": 910,
+        "heading": 135.58,
+        "updated_utc": "2026-12-18 12:34:06 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.3587,
+          65.1942
+        ]
+      },
+      "properties": {
+        "callsign": "FNA574",
         "country": "Iceland",
-        "altitude_ft": 23675,
-        "speed_kmh": 746,
-        "heading": 72.37,
-        "updated_utc": "2026-12-18 06:02:35 UTC"
+        "altitude_ft": 15000,
+        "speed_kmh": 465,
+        "heading": 13.59,
+        "updated_utc": "2026-12-18 12:34:06 UTC"
       }
     },
     {
@@ -114,17 +96,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -24.0291,
-          63.8759
+          -24.341,
+          65.8
         ]
       },
       "properties": {
-        "callsign": "ICE614",
-        "country": "Iceland",
-        "altitude_ft": 12350,
-        "speed_kmh": 526,
-        "heading": 73.22,
-        "updated_utc": "2026-12-18 06:02:35 UTC"
+        "callsign": "KLM623",
+        "country": "Kingdom of the Netherlands",
+        "altitude_ft": 31975,
+        "speed_kmh": 879,
+        "heading": 277.26,
+        "updated_utc": "2026-12-18 12:34:06 UTC"
       }
     },
     {
@@ -132,71 +114,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -22.6143,
-          63.9917
+          -26.6097,
+          66.0728
         ]
       },
       "properties": {
-        "callsign": "ICE50G",
-        "country": "Iceland",
-        "altitude_ft": 32325,
-        "speed_kmh": 32,
-        "heading": 270,
-        "updated_utc": "2026-12-18 06:02:35 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -23.7205,
-          64.0421
-        ]
-      },
-      "properties": {
-        "callsign": "ICE664",
-        "country": "Iceland",
-        "altitude_ft": 8650,
-        "speed_kmh": 506,
-        "heading": 99.91,
-        "updated_utc": "2026-12-18 06:02:35 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -7.17,
-          58.0881
-        ]
-      },
-      "properties": {
-        "callsign": "UAL20",
+        "callsign": "UAL963",
         "country": "United States",
-        "altitude_ft": 37000,
-        "speed_kmh": 918,
-        "heading": 122.73,
-        "updated_utc": "2026-12-18 06:02:35 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -20.8084,
-          64.1095
-        ]
-      },
-      "properties": {
-        "callsign": "UPS212",
-        "country": "United States",
-        "altitude_ft": 30000,
-        "speed_kmh": 872,
-        "heading": 286.78,
-        "updated_utc": "2026-12-18 06:02:35 UTC"
+        "altitude_ft": 32000,
+        "speed_kmh": 823,
+        "heading": 268.58,
+        "updated_utc": "2026-12-18 12:34:06 UTC"
       }
     }
   ]
