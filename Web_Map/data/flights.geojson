@@ -1,4 +1,203 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.2157,
+          65.5287
+        ]
+      },
+      "properties": {
+        "callsign": "N750KD",
+        "country": "United States",
+        "altitude_ft": 45000,
+        "speed_kmh": 975,
+        "heading": 118.61,
+        "updated_utc": "2026-12-18 06:02:35 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.0287,
+          61.5798
+        ]
+      },
+      "properties": {
+        "callsign": "FIN20",
+        "country": "Finland",
+        "altitude_ft": 39000,
+        "speed_kmh": 967,
+        "heading": 78.17,
+        "updated_utc": "2026-12-18 06:02:35 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.297,
+          63.9204
+        ]
+      },
+      "properties": {
+        "callsign": "ICE622",
+        "country": "Iceland",
+        "altitude_ft": 6175,
+        "speed_kmh": 459,
+        "heading": 64.68,
+        "updated_utc": "2026-12-18 06:02:35 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -26.0238,
+          63.2614
+        ]
+      },
+      "properties": {
+        "callsign": "ICE616",
+        "country": "Iceland",
+        "altitude_ft": 28475,
+        "speed_kmh": 786,
+        "heading": 58.78,
+        "updated_utc": "2026-12-18 06:02:35 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.6114,
+          63.9883
+        ]
+      },
+      "properties": {
+        "callsign": "ICE38C",
+        "country": "Iceland",
+        "altitude_ft": null,
+        "speed_kmh": 15,
+        "heading": 343.12,
+        "updated_utc": "2026-12-18 06:02:35 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.5243,
+          63.6711
+        ]
+      },
+      "properties": {
+        "callsign": "ICE2B",
+        "country": "Iceland",
+        "altitude_ft": 23675,
+        "speed_kmh": 746,
+        "heading": 72.37,
+        "updated_utc": "2026-12-18 06:02:35 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24.0291,
+          63.8759
+        ]
+      },
+      "properties": {
+        "callsign": "ICE614",
+        "country": "Iceland",
+        "altitude_ft": 12350,
+        "speed_kmh": 526,
+        "heading": 73.22,
+        "updated_utc": "2026-12-18 06:02:35 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.6143,
+          63.9917
+        ]
+      },
+      "properties": {
+        "callsign": "ICE50G",
+        "country": "Iceland",
+        "altitude_ft": 32325,
+        "speed_kmh": 32,
+        "heading": 270,
+        "updated_utc": "2026-12-18 06:02:35 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.7205,
+          64.0421
+        ]
+      },
+      "properties": {
+        "callsign": "ICE664",
+        "country": "Iceland",
+        "altitude_ft": 8650,
+        "speed_kmh": 506,
+        "heading": 99.91,
+        "updated_utc": "2026-12-18 06:02:35 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.17,
+          58.0881
+        ]
+      },
+      "properties": {
+        "callsign": "UAL20",
+        "country": "United States",
+        "altitude_ft": 37000,
+        "speed_kmh": 918,
+        "heading": 122.73,
+        "updated_utc": "2026-12-18 06:02:35 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.8084,
+          64.1095
+        ]
+      },
+      "properties": {
+        "callsign": "UPS212",
+        "country": "United States",
+        "altitude_ft": 30000,
+        "speed_kmh": 872,
+        "heading": 286.78,
+        "updated_utc": "2026-12-18 06:02:35 UTC"
+      }
+    }
+  ]
 }
