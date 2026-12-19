@@ -1,41 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -21.5877,
-          62.9596
-        ]
-      },
-      "properties": {
-        "callsign": "ICE971",
-        "country": "Iceland",
-        "altitude_ft": 24025,
-        "speed_kmh": 717,
-        "heading": 336.41,
-        "updated_utc": "2026-12-18 21:26:32 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.6054,
-          63.9901
-        ]
-      },
-      "properties": {
-        "callsign": "ICE973",
-        "country": "Iceland",
-        "altitude_ft": null,
-        "speed_kmh": 41,
-        "heading": 2.81,
-        "updated_utc": "2026-12-18 21:26:32 UTC"
-      }
-    }
-  ]
+  "features": []
 }
