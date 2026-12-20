@@ -6,53 +6,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -22.6354,
-          64.0149
+          -21.1022,
+          65.1947
+        ]
+      },
+      "properties": {
+        "callsign": "ETD6VH",
+        "country": "United Arab Emirates",
+        "altitude_ft": 36000,
+        "speed_kmh": 971,
+        "heading": 113.49,
+        "updated_utc": "2026-12-20 01:14:03 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.8475,
+          64.0477
         ]
       },
       "properties": {
         "callsign": "AZG1745",
         "country": "Azerbaijan",
-        "altitude_ft": 2850,
-        "speed_kmh": 322,
-        "heading": 180.99,
-        "updated_utc": "2026-12-19 22:24:52 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -17.7445,
-          64.0017
-        ]
-      },
-      "properties": {
-        "callsign": "ICE41E",
-        "country": "Iceland",
-        "altitude_ft": 36000,
-        "speed_kmh": 787,
-        "heading": 276.62,
-        "updated_utc": "2026-12-19 22:24:52 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.6054,
-          63.9823
-        ]
-      },
-      "properties": {
-        "callsign": "ICE971",
-        "country": "Iceland",
-        "altitude_ft": null,
-        "speed_kmh": 111,
-        "heading": 180,
-        "updated_utc": "2026-12-19 22:24:52 UTC"
+        "altitude_ft": 28225,
+        "speed_kmh": 762,
+        "heading": 276,
+        "updated_utc": "2026-12-20 01:14:03 UTC"
       }
     }
   ]
