@@ -6,17 +6,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -5.5094,
-          58.001
+          -21.9371,
+          64.1268
         ]
       },
       "properties": {
-        "callsign": "LOG17DN",
+        "callsign": "CFTGI",
+        "country": "Canada",
+        "altitude_ft": null,
+        "speed_kmh": 52,
+        "heading": 177.19,
+        "updated_utc": "2026-12-22 21:16:32 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.9134,
+          61.7902
+        ]
+      },
+      "properties": {
+        "callsign": "RJA261G",
+        "country": "Jordan",
+        "altitude_ft": 40000,
+        "speed_kmh": 825,
+        "heading": 260.05,
+        "updated_utc": "2026-12-22 21:16:32 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -17.4106,
+          62.9751
+        ]
+      },
+      "properties": {
+        "callsign": "EZY98UW",
         "country": "United Kingdom",
-        "altitude_ft": 10025,
-        "speed_kmh": 449,
-        "heading": 302.18,
-        "updated_utc": "2026-12-22 15:59:58 UTC"
+        "altitude_ft": 37000,
+        "speed_kmh": 805,
+        "heading": 116.51,
+        "updated_utc": "2026-12-22 21:16:32 UTC"
       }
     },
     {
@@ -24,125 +60,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -27.5305,
-          62.1156
+          -21.242,
+          64.45
         ]
       },
       "properties": {
-        "callsign": "DLH446",
-        "country": "Germany",
-        "altitude_ft": 36000,
-        "speed_kmh": 911,
-        "heading": 290.46,
-        "updated_utc": "2026-12-22 15:59:58 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -24.5323,
-          61.5908
-        ]
-      },
-      "properties": {
-        "callsign": "QTR66B",
-        "country": "Qatar",
-        "altitude_ft": 34000,
-        "speed_kmh": 898,
-        "heading": 270.47,
-        "updated_utc": "2026-12-22 15:59:58 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -19.7432,
-          64.8469
-        ]
-      },
-      "properties": {
-        "callsign": "ICE46R",
-        "country": "Iceland",
-        "altitude_ft": 21000,
-        "speed_kmh": 629,
-        "heading": 50.97,
-        "updated_utc": "2026-12-22 15:59:58 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.1283,
-          63.7011
-        ]
-      },
-      "properties": {
-        "callsign": "ICE533",
-        "country": "Iceland",
-        "altitude_ft": 6025,
-        "speed_kmh": 596,
-        "heading": 317.64,
-        "updated_utc": "2026-12-22 15:59:58 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.0236,
-          63.4072
-        ]
-      },
-      "properties": {
-        "callsign": "ICE955",
-        "country": "Iceland",
-        "altitude_ft": 10750,
-        "speed_kmh": 623,
-        "heading": 327.63,
-        "updated_utc": "2026-12-22 15:59:58 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -26.7241,
-          63.4303
-        ]
-      },
-      "properties": {
-        "callsign": "SAS927",
-        "country": "Norway",
-        "altitude_ft": 38000,
-        "speed_kmh": 783,
-        "heading": 255.9,
-        "updated_utc": "2026-12-22 15:59:58 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -21.1872,
-          63.8329
-        ]
-      },
-      "properties": {
-        "callsign": "OCN4VG",
-        "country": "Germany",
-        "altitude_ft": 18825,
-        "speed_kmh": 740,
-        "heading": 109.75,
-        "updated_utc": "2026-12-22 15:59:58 UTC"
+        "callsign": "N17KJ",
+        "country": "United States",
+        "altitude_ft": 42975,
+        "speed_kmh": 920,
+        "heading": 309.2,
+        "updated_utc": "2026-12-22 21:16:32 UTC"
       }
     }
   ]
