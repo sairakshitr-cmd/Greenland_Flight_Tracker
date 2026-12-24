@@ -6,17 +6,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -22.5471,
-          63.9287
+          -24.5543,
+          62.0902
         ]
       },
       "properties": {
-        "callsign": "WZZ3567",
-        "country": "Hungary",
-        "altitude_ft": 3100,
-        "speed_kmh": 377,
-        "heading": 113.42,
-        "updated_utc": "2026-12-24 01:01:06 UTC"
+        "callsign": "AIC105",
+        "country": "India",
+        "altitude_ft": 40000,
+        "speed_kmh": 882,
+        "heading": 270.36,
+        "updated_utc": "2026-12-24 07:21:51 UTC"
       }
     },
     {
@@ -24,17 +24,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -22.8098,
-          63.7958
+          -26.0308,
+          65.4855
         ]
       },
       "properties": {
-        "callsign": "UAE4M",
-        "country": "United Arab Emirates",
-        "altitude_ft": 33000,
-        "speed_kmh": 950,
-        "heading": 79.33,
-        "updated_utc": "2026-12-24 01:01:06 UTC"
+        "callsign": "AIC119",
+        "country": "India",
+        "altitude_ft": 36000,
+        "speed_kmh": 834,
+        "heading": 255.47,
+        "updated_utc": "2026-12-24 07:21:51 UTC"
       }
     },
     {
@@ -42,17 +42,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -68.5392,
-          66.0375
+          -21.3586,
+          64.1786
         ]
       },
       "properties": {
-        "callsign": "AKT4815",
-        "country": "Canada",
-        "altitude_ft": 24000,
-        "speed_kmh": 500,
-        "heading": 180,
-        "updated_utc": "2026-12-24 01:01:06 UTC"
+        "callsign": "ICE30R",
+        "country": "Iceland",
+        "altitude_ft": 13800,
+        "speed_kmh": 457,
+        "heading": 74.72,
+        "updated_utc": "2026-12-24 07:21:51 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.5776,
+          63.8838
+        ]
+      },
+      "properties": {
+        "callsign": "ICE820",
+        "country": "Iceland",
+        "altitude_ft": 8825,
+        "speed_kmh": 566,
+        "heading": 60.42,
+        "updated_utc": "2026-12-24 07:21:51 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.6541,
+          58.3811
+        ]
+      },
+      "properties": {
+        "callsign": "EZY37XV",
+        "country": "United Kingdom",
+        "altitude_ft": 34000,
+        "speed_kmh": 697,
+        "heading": 328.8,
+        "updated_utc": "2026-12-24 07:21:51 UTC"
       }
     }
   ]
