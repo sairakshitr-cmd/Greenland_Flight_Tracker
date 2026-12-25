@@ -6,17 +6,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -19.4555,
-          63.8686
+          -20.2953,
+          64.0737
         ]
       },
       "properties": {
-        "callsign": "AAL137",
+        "callsign": "UAL3900",
         "country": "United States",
-        "altitude_ft": 36000,
-        "speed_kmh": 910,
-        "heading": 298.96,
-        "updated_utc": "2026-12-25 14:29:12 UTC"
+        "altitude_ft": 38000,
+        "speed_kmh": 920,
+        "heading": 299.56,
+        "updated_utc": "2026-12-25 20:00:42 UTC"
       }
     },
     {
@@ -24,17 +24,89 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -22.0673,
-          64.2694
+          -18.7507,
+          65.2471
         ]
       },
       "properties": {
-        "callsign": "UAL4",
+        "callsign": "DLH432",
+        "country": "Germany",
+        "altitude_ft": 37000,
+        "speed_kmh": 901,
+        "heading": 296.62,
+        "updated_utc": "2026-12-25 20:00:42 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.0286,
+          66.3797
+        ]
+      },
+      "properties": {
+        "callsign": "AIC83A",
+        "country": "India",
+        "altitude_ft": 34000,
+        "speed_kmh": 899,
+        "heading": 285.9,
+        "updated_utc": "2026-12-25 20:00:42 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.1268,
+          64.509
+        ]
+      },
+      "properties": {
+        "callsign": "RJA5268",
+        "country": "Jordan",
+        "altitude_ft": 38975,
+        "speed_kmh": 908,
+        "heading": 117.98,
+        "updated_utc": "2026-12-25 20:00:42 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.782,
+          63.5402
+        ]
+      },
+      "properties": {
+        "callsign": "FNA77A",
+        "country": "Iceland",
+        "altitude_ft": 11925,
+        "speed_kmh": 291,
+        "heading": 198.55,
+        "updated_utc": "2026-12-25 20:00:42 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.1409,
+          58.143
+        ]
+      },
+      "properties": {
+        "callsign": "FDX7",
         "country": "United States",
         "altitude_ft": 32000,
-        "speed_kmh": 914,
-        "heading": 285.64,
-        "updated_utc": "2026-12-25 14:29:12 UTC"
+        "speed_kmh": 797,
+        "heading": 322.84,
+        "updated_utc": "2026-12-25 20:00:42 UTC"
       }
     },
     {
@@ -42,17 +114,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -66.3211,
-          66.8943
+          -21.0482,
+          65.2816
         ]
       },
       "properties": {
-        "callsign": "AFR22N",
+        "callsign": "THT427",
         "country": "France",
-        "altitude_ft": 34000,
-        "speed_kmh": 820,
-        "heading": 240.37,
-        "updated_utc": "2026-12-25 14:29:12 UTC"
+        "altitude_ft": 38000,
+        "speed_kmh": 901,
+        "heading": 299.83,
+        "updated_utc": "2026-12-25 20:00:42 UTC"
       }
     },
     {
@@ -60,143 +132,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -22.0156,
-          64.5994
+          -24.6691,
+          63.6916
         ]
       },
       "properties": {
-        "callsign": "BAW5L",
-        "country": "United Kingdom",
-        "altitude_ft": 36000,
-        "speed_kmh": 909,
-        "heading": 303.37,
-        "updated_utc": "2026-12-25 14:29:12 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -26.8951,
-          65.4897
-        ]
-      },
-      "properties": {
-        "callsign": "BAW2PD",
-        "country": "United Kingdom",
-        "altitude_ft": 35975,
-        "speed_kmh": 915,
-        "heading": 293.5,
-        "updated_utc": "2026-12-25 14:29:12 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.5526,
-          65.9172
-        ]
-      },
-      "properties": {
-        "callsign": "VIR19Z",
-        "country": "United Kingdom",
-        "altitude_ft": 35975,
-        "speed_kmh": 917,
-        "heading": 308.93,
-        "updated_utc": "2026-12-25 14:29:12 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -18.3251,
-          64.3117
-        ]
-      },
-      "properties": {
-        "callsign": "ICE319",
-        "country": "Iceland",
-        "altitude_ft": 34875,
-        "speed_kmh": 787,
-        "heading": 254.72,
-        "updated_utc": "2026-12-25 14:29:12 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -21.1792,
-          63.4272
-        ]
-      },
-      "properties": {
-        "callsign": "AAL79",
-        "country": "United States",
-        "altitude_ft": 35975,
-        "speed_kmh": 917,
-        "heading": 308.44,
-        "updated_utc": "2026-12-25 14:29:12 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -19.4608,
-          63.9537
-        ]
-      },
-      "properties": {
-        "callsign": "UAL195",
-        "country": "United States",
-        "altitude_ft": 34000,
-        "speed_kmh": 890,
-        "heading": 287.68,
-        "updated_utc": "2026-12-25 14:29:12 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -23.0664,
-          66.3842
-        ]
-      },
-      "properties": {
-        "callsign": "KLM677",
-        "country": "Kingdom of the Netherlands",
-        "altitude_ft": 37000,
-        "speed_kmh": 887,
-        "heading": 285.75,
-        "updated_utc": "2026-12-25 14:29:12 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.3376,
-          58.7125
-        ]
-      },
-      "properties": {
-        "callsign": "SWR8T",
-        "country": "Switzerland",
-        "altitude_ft": 27575,
-        "speed_kmh": 758,
-        "heading": 314.31,
-        "updated_utc": "2026-12-25 14:29:12 UTC"
+        "callsign": "FBU80G",
+        "country": "France",
+        "altitude_ft": 38000,
+        "speed_kmh": 903,
+        "heading": 318.49,
+        "updated_utc": "2026-12-25 20:00:42 UTC"
       }
     }
   ]
