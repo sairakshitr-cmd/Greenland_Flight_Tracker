@@ -1,4 +1,185 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.7425,
+          64.9666
+        ]
+      },
+      "properties": {
+        "callsign": "THY6018",
+        "country": "Turkey",
+        "altitude_ft": 35000,
+        "speed_kmh": 989,
+        "heading": 98.72,
+        "updated_utc": "2026-12-27 10:42:32 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.0103,
+          58.382
+        ]
+      },
+      "properties": {
+        "callsign": "DAL57",
+        "country": "United States",
+        "altitude_ft": 36000,
+        "speed_kmh": 627,
+        "heading": 310.09,
+        "updated_utc": "2026-12-27 10:42:32 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.4673,
+          63.9849
+        ]
+      },
+      "properties": {
+        "callsign": "EZY42TH",
+        "country": "United Kingdom",
+        "altitude_ft": 2250,
+        "speed_kmh": 217,
+        "heading": 270,
+        "updated_utc": "2026-12-27 10:42:32 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -21.6707,
+          62.4331
+        ]
+      },
+      "properties": {
+        "callsign": "ICE966",
+        "country": "Iceland",
+        "altitude_ft": 29000,
+        "speed_kmh": 786,
+        "heading": 164.56,
+        "updated_utc": "2026-12-27 10:42:32 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.5758,
+          63.0144
+        ]
+      },
+      "properties": {
+        "callsign": "LOT34",
+        "country": "Poland",
+        "altitude_ft": 42975,
+        "speed_kmh": 1068,
+        "heading": 85.92,
+        "updated_utc": "2026-12-27 10:42:32 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -23.6464,
+          62.8077
+        ]
+      },
+      "properties": {
+        "callsign": "WJA2",
+        "country": "Canada",
+        "altitude_ft": 37000,
+        "speed_kmh": 1043,
+        "heading": 114.88,
+        "updated_utc": "2026-12-27 10:42:32 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -19.9515,
+          64.0511
+        ]
+      },
+      "properties": {
+        "callsign": "SAS595",
+        "country": "Ireland",
+        "altitude_ft": 23250,
+        "speed_kmh": 590,
+        "heading": 266.4,
+        "updated_utc": "2026-12-27 10:42:32 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -20.4107,
+          63.6622
+        ]
+      },
+      "properties": {
+        "callsign": "BAW800",
+        "country": "United Kingdom",
+        "altitude_ft": 18900,
+        "speed_kmh": 615,
+        "heading": 295.33,
+        "updated_utc": "2026-12-27 10:42:32 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.0041,
+          63.7918
+        ]
+      },
+      "properties": {
+        "callsign": "EZY63VA",
+        "country": "United Kingdom",
+        "altitude_ft": 15550,
+        "speed_kmh": 668,
+        "heading": 111.3,
+        "updated_utc": "2026-12-27 10:42:32 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2198,
+          58.0228
+        ]
+      },
+      "properties": {
+        "callsign": "TOM5XK",
+        "country": "United Kingdom",
+        "altitude_ft": 34000,
+        "speed_kmh": 644,
+        "heading": 329.01,
+        "updated_utc": "2026-12-27 10:42:32 UTC"
+      }
+    }
+  ]
 }
