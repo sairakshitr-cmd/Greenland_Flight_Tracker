@@ -6,53 +6,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -22.5851,
-          63.9849
+          -68.5461,
+          65.9351
         ]
       },
       "properties": {
-        "callsign": "N200EL",
-        "country": "United States",
-        "altitude_ft": 1150,
-        "speed_kmh": 217,
-        "heading": 270,
-        "updated_utc": "2026-12-27 21:25:57 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -67.1428,
-          66.0141
-        ]
-      },
-      "properties": {
-        "callsign": "BAW28K",
-        "country": "United Kingdom",
-        "altitude_ft": 36000,
-        "speed_kmh": 871,
-        "heading": 247.63,
-        "updated_utc": "2026-12-27 21:25:57 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -66.0435,
-          66.0556
-        ]
-      },
-      "properties": {
-        "callsign": "AKT824",
+        "callsign": "BFF201",
         "country": "Canada",
-        "altitude_ft": 6700,
-        "speed_kmh": 362,
-        "heading": 200.38,
-        "updated_utc": "2026-12-27 21:25:57 UTC"
+        "altitude_ft": 30000,
+        "speed_kmh": 580,
+        "heading": 180.18,
+        "updated_utc": "2026-12-28 01:26:40 UTC"
       }
     },
     {
@@ -60,17 +24,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -19.5653,
-          64.9483
+          -17.1768,
+          63.9952
         ]
       },
       "properties": {
-        "callsign": "FNA78C",
-        "country": "Iceland",
-        "altitude_ft": 19000,
-        "speed_kmh": 542,
-        "heading": 53.76,
-        "updated_utc": "2026-12-27 21:25:57 UTC"
+        "callsign": "ETD6VH",
+        "country": "United Arab Emirates",
+        "altitude_ft": 36000,
+        "speed_kmh": 1007,
+        "heading": 115.01,
+        "updated_utc": "2026-12-28 01:26:40 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -22.5688,
+          63.8944
+        ]
+      },
+      "properties": {
+        "callsign": "WZZ3567",
+        "country": "Malta",
+        "altitude_ft": 9325,
+        "speed_kmh": 575,
+        "heading": 109.78,
+        "updated_utc": "2026-12-28 01:26:40 UTC"
       }
     }
   ]
