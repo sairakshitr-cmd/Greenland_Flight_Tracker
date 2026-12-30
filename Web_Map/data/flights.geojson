@@ -6,17 +6,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -69.2398,
-          66.102
+          -17.8705,
+          63.1267
         ]
       },
       "properties": {
-        "callsign": "VIR155M",
-        "country": "United Kingdom",
-        "altitude_ft": 35975,
-        "speed_kmh": 851,
-        "heading": 252,
-        "updated_utc": "2026-12-29 22:56:53 UTC"
+        "callsign": "WZZ3567",
+        "country": "Hungary",
+        "altitude_ft": 36400,
+        "speed_kmh": 849,
+        "heading": 115.17,
+        "updated_utc": "2026-12-30 03:13:05 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.8513,
+          68.0567
+        ]
+      },
+      "properties": {
+        "callsign": "ICE680",
+        "country": "Iceland",
+        "altitude_ft": 34975,
+        "speed_kmh": 883,
+        "heading": 89.88,
+        "updated_utc": "2026-12-30 03:13:05 UTC"
       }
     }
   ]
