@@ -6,89 +6,17 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -19.1509,
-          63.2025
+          -5.9641,
+          58.4179
         ]
       },
       "properties": {
-        "callsign": "WZZ89J",
-        "country": "Hungary",
-        "altitude_ft": 33300,
-        "speed_kmh": 784,
-        "heading": 293.54,
-        "updated_utc": "2026-12-30 23:32:58 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -25.5612,
-          64.0851
-        ]
-      },
-      "properties": {
-        "callsign": "THY29M",
-        "country": "Turkey",
-        "altitude_ft": 38000,
-        "speed_kmh": 867,
-        "heading": 269.39,
-        "updated_utc": "2026-12-30 23:32:58 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -69.9077,
-          70.0525
-        ]
-      },
-      "properties": {
-        "callsign": "CPA831",
-        "country": "China",
-        "altitude_ft": 31000,
-        "speed_kmh": 915,
-        "heading": 31.08,
-        "updated_utc": "2026-12-30 23:32:58 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.6066,
-          63.9917
-        ]
-      },
-      "properties": {
-        "callsign": "ICE217",
-        "country": "Iceland",
-        "altitude_ft": null,
-        "speed_kmh": 22,
-        "heading": 278.44,
-        "updated_utc": "2026-12-30 23:32:58 UTC"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -22.8881,
-          63.3686
-        ]
-      },
-      "properties": {
-        "callsign": "FDX1",
+        "callsign": "UPS208",
         "country": "United States",
-        "altitude_ft": 34000,
-        "speed_kmh": 832,
-        "heading": 284.44,
-        "updated_utc": "2026-12-30 23:32:58 UTC"
+        "altitude_ft": 32025,
+        "speed_kmh": 821,
+        "heading": 309.14,
+        "updated_utc": "2026-12-31 03:52:39 UTC"
       }
     },
     {
@@ -96,17 +24,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -19.4883,
-          64.9487
+          -18.0111,
+          63.8613
         ]
       },
       "properties": {
-        "callsign": "AMX026",
+        "callsign": "UAL91",
         "country": "United States",
-        "altitude_ft": 36000,
-        "speed_kmh": 873,
-        "heading": 290.36,
-        "updated_utc": "2026-12-30 23:32:58 UTC"
+        "altitude_ft": 35975,
+        "speed_kmh": 869,
+        "heading": 279.94,
+        "updated_utc": "2026-12-31 03:52:39 UTC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.6163,
+          65.4442
+        ]
+      },
+      "properties": {
+        "callsign": "JAL41",
+        "country": "Japan",
+        "altitude_ft": 39000,
+        "speed_kmh": 914,
+        "heading": 134.84,
+        "updated_utc": "2026-12-31 03:52:39 UTC"
       }
     }
   ]
